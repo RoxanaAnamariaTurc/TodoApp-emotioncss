@@ -52,6 +52,3 @@ Uses React Context API for simple, centralized state management:
 - Optimistic updates
 - Type-safe actions
 
-```
-
-```
